@@ -20,7 +20,7 @@ A data frame with 7,920 rows and 17 columns
 \item{CL}{Individual Clearance}
 \item{Q}{Individual Inter-compartmental Clearance}
 \item{V2}{Individual Peripheral Volume}
-\item{SS}{Steady State}
+\item{SS}{Steady state flag (0 = no steady state, 1 = steady state)}
 \item{RATE}{NONMEM Rate}
 \item{II}{Interdose Interval}
 \item{SD}{Single Dose Flag}

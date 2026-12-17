@@ -18,7 +18,7 @@
 ##'   \item{V2}{Individual Simulated Peripheral Volume}
 ##'   \item{CL}{Individual Clearance}
 ##'   \item{KA}{Individual Ka}
-##'   \item{SS}{Steady State}
+##'   \item{SS}{Steady state flag (0 = no steady state, 1 = steady state)}
 ##'   \item{II}{Interdose Interval}
 ##'   \item{SD}{Single Dose Flag}
 ##'   \item{CMT}{Compartment}

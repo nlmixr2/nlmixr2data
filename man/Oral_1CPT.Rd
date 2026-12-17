@@ -19,7 +19,7 @@ A data frame with 7,920 rows and 15 columns
 \item{V}{Individual Simulated Volume}
 \item{CL}{Individual Clearance}
 \item{KA}{Individual Ka}
-\item{SS}{Steady State}
+\item{SS}{Steady state flag (0 = no steady state, 1 = steady state)}
 \item{II}{Interdose Interval}
 \item{SD}{Single Dose Flag}
 \item{CMT}{Compartment}

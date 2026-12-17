@@ -17,7 +17,7 @@
 ##'   \item{CL}{Individual Clearance}
 ##'   \item{Q}{Individual Between Compartment Clearance}
 ##'   \item{V2}{Periperial Volume}
-##'   \item{SS}{Steady State Flag}
+##'   \item{SS}{Steady state flag (0 = no steady state, 1 = steady state)}
 ##'   \item{II}{Interdose interval}
 ##'   \item{SD}{Single Dose Flag}
 ##'   \item{CMT}{Compartment Indicator}

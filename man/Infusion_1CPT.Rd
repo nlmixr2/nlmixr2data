@@ -18,7 +18,7 @@ A data frame with 7,920 rows and 14 columns
 \item{DOSE}{Dose}
 \item{V}{Individual Simulated Volume}
 \item{CL}{Individual Clearance}
-\item{SS}{Steady State}
+\item{SS}{Steady state flag (0 = no steady state, 1 = steady state)}
 \item{II}{Interdose Interval}
 \item{SD}{Single Dose Flag}
 \item{RATE}{NONMEM Rate}
